@@ -47,7 +47,7 @@ app.get('/', (req, res) => {
             <title>AWS Node.js Application</title>
         </head>
         <body>
-            <h1>Welcome to AWS EC2!</h1>
+            <h1>Welcome to AWS EC2! I'm Learning AWS</h1>
             <h2>Node.js Application Successfully Deployed</h2>
             <p>Operating System: Ubuntu</p>
             <p>Application: Node.js + Express</p>
